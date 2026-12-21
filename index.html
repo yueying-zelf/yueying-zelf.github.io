@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yue Ying (Zelf)</title>
+<meta name="claude:search" content="A bilingual personal homepage for a finance undergraduate in a classic academic style: serif name with navigation on one ruled header line, a warm gold accent, and a portrait beside a pale blue-grey text panel, with education and contact rows below. Four tabs cover about me, experience and expertise, awards with event photos, and a personal tab with a WeChat official account and interests. Also known as an academic homepage or personal website.">
+<meta name="description" content="Yue Ying (Zelf) — Finance undergraduate, Guanghua School of Management, Peking University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0b131c);--ink:light-dark(#121a24,#e9eaea);--mute:light-dark(#596370,#9fabb7);--link:light-dark(#1d5a6b,#7fc4d2);--line:light-dark(#e4e2dc,#1f2c3a);--panel:light-dark(#eef2f6,#132232);--panelink:light-dark(#121a24,#eef2f5);--red:#c9952f;--ph:light-dark(#eef0f2,#1c1f23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.65 "Crimson Pro","Noto Serif SC",Georgia,serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+body:not(.zh) .zh,body.zh .en{display:none}
+body.zh{font-size:17px}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-top:5px solid var(--red);padding:40px 0 0}
+header .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 40px;border-bottom:1px solid var(--line);padding-bottom:18px}
+.name{font:600 clamp(34px,5vw,46px)/1.05 "Cormorant Garamond","Noto Serif SC",serif;letter-spacing:.02em;margin:0}
+.sub{color:var(--mute);margin:6px 0 0;font-size:17px;font-style:italic}
+.navrow{display:flex;align-items:center;gap:22px}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px}
+nav a{font:500 18px "Crimson Pro","Noto Serif SC",serif;text-decoration:none;color:var(--mute);padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink)}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--red)}
+#lang{white-space:nowrap;flex:none;font:500 15px "Crimson Pro","Noto Serif SC",serif;color:var(--mute);background:none;border:1px solid var(--line);border-radius:3px;min-height:36px;padding:0 12px;cursor:pointer}
+@media(max-width:700px){header{padding-top:28px}nav{gap:2px 20px}nav a{font-size:17px}}
+</style>
+<header>
+ <div class="wrap">
+  <div>
+  <h1 class="name"><span class="en">Yue Ying (Zelf)</span><span class="zh">应越</span></h1>
+  <p class="sub"><span class="en">应越</span><span class="zh">Yue Ying (Zelf)</span></p>
+  </div>
+  <div class="navrow">
+   <nav aria-label="Sections">
+    <a href="#about"><span class="en">About</span><span class="zh">关于我</span></a>
+    <a href="#experience"><span class="en">Experience</span><span class="zh">经历与专长</span></a>
+    <a href="#awards"><span class="en">Awards</span><span class="zh">荣誉奖项</span></a>
+    <a href="#personal"><span class="en">Personal</span><span class="zh">个人</span></a>
+   </nav>
+   <button id="lang" type="button" aria-label="Switch language">中文</button>
+  </div>
+ </div>
+</header>
+
+<style>
+main.wrap{padding-top:44px;padding-bottom:72px}
+.view[hidden]{display:none}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch}
+.photo{display:block;width:100%;height:100%;min-height:560px;object-fit:cover;object-position:50% 25%;background:var(--ph)}
+.panel{background:var(--panel);color:var(--panelink);padding:clamp(28px,4.5vw,56px);font-size:18px;line-height:1.7;display:flex;flex-direction:column;justify-content:center;border-left:5px solid var(--red)}
+.panel p{margin:0 0 18px}.panel p:last-child{margin:0}
+.panel a{color:var(--link)}
+.contact{margin-top:44px;display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:20px;border-top:2px solid var(--line);padding-top:36px}
+h2{font:600 26px/1.2 "Cormorant Garamond","Noto Serif SC",serif;letter-spacing:.1em;text-transform:uppercase;margin:0}
+.contact ul{list-style:none;margin:0;padding:0}
+.contact li{margin:0 0 12px;overflow-wrap:anywhere}
+.contact small{display:block;color:var(--mute);font-size:15px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.photo{aspect-ratio:4/3;height:auto;min-height:0}.panel{font-size:18px;border-left:0;border-top:5px solid var(--red)}.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap">
+
+<section class="view" id="v-about" aria-labelledby="h-about">
+ <h2 id="h-about" hidden>About</h2>
+ <div class="hero">
+  <img class="photo" src="photo.jpg" alt="Portrait of Yue Ying" width="750" height="1000">
+  <div class="panel">
+   <p class="en">I am a Finance undergraduate at Guanghua School of Management, Peking University, and spent Fall 2026 as an exchange student in the Department of Economics at UC Berkeley.</p>
+   <p class="en">I hope to become a finance professional who combines expertise with industry insight, and to contribute to building China into a strong financial nation.</p>
+   <p class="zh">我是北京大学光华管理学院金融学专业本科生，2026 年秋季在加州大学伯克利分校经济学系交换学习。</p>
+   <p class="zh">“绝知此事要躬行”。专业学习之外，我曾实地参访调研北京、乌兰察布、济南、日照、杭州等多座城市的 30 余家企业，亲身参加韩国庆州 APEC CEO 峰会，整理撰写数万字的一手调研纪要和报告。</p>
+   <p class="zh">“只眼须凭自主张”。我借由个人公众号分享商业观察、热点概念和宏观经济事件，靠输出倒逼自己提升专业能力。</p>
+   <p class="zh">在未来，我希望成为一名兼具专业能力与产业洞察的优秀金融人才，为建设金融强国贡献力量。</p>
+  </div>
+ </div>
+ <div class="contact">
+  <h2><span class="en">Education</span><span class="zh">教育背景</span></h2>
+  <ul>
+   <li><div class="row"><span><span class="en">Peking University, Guanghua School of Management</span><span class="zh">北京大学光华管理学院</span></span><span class="date"><span class="en">Sep 2024 – Jul 2028 (expected)</span><span class="zh">2024.09 – 2028.07（预计）</span></span></div>
+    <small><span class="en">B.A. in Finance</span><span class="zh">金融学专业本科</span></small></li>
+   <li><div class="row"><span><span class="en">University of California, Berkeley</span><span class="zh">加州大学伯克利分校</span></span><span class="date"><span class="en">Aug – Dec 2026</span><span class="zh">2026.08 – 2026.12</span></span></div>
+    <small><span class="en">Exchange Student, Department of Economics (BESAP)</span><span class="zh">经济学系 BESAP 项目交换</span></small></li>
+  </ul>
+ </div>
+ <div class="contact" id="contact">
+  <h2><span class="en">Contact</span><span class="zh">联系方式</span></h2>
+  <ul>
+   <li><a href="mailto:zelf@stu.pku.edu.cn">zelf@stu.pku.edu.cn</a> <small><span class="en">Peking University</span><span class="zh">北京大学邮箱</span></small></li>
+   <li><a href="mailto:zelfyy@163.com">zelfyy@163.com</a> <small><span class="en">Personal</span><span class="zh">个人邮箱</span></small></li>
+  </ul>
+ </div>
+</section>
+
+<style>
+.block{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:28px;padding:40px 0;border-top:2px solid var(--line)}
+.block:first-child{border-top:0;padding-top:0}
+.block>h2 .zh{white-space:nowrap}
+.entry{margin:0 0 26px}.entry:last-child{margin:0}
+h3{font:600 21px/1.4 "Crimson Pro","Noto Serif SC",serif;margin:0}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px}
+.date{color:var(--mute);font-size:16px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.meta{color:var(--mute);font-size:17px;margin:2px 0 0}
+.work{margin:6px 0 0}
+.detail{margin:8px 0 0;max-width:46em;font-size:17px;line-height:1.75}
+.work a,.awards a{text-decoration-color:var(--red);text-decoration-thickness:1.5px}
+.tag{font:600 13px "Crimson Pro","Noto Serif SC",serif;letter-spacing:.1em;text-transform:uppercase;color:var(--link);margin-right:8px}
+.skills{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.skills li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px}
+.skills b{font-weight:600}
+@media(max-width:760px){.block{grid-template-columns:minmax(0,1fr);gap:16px}.skills li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="view" id="v-experience" hidden>
+ <div class="block">
+  <h2><span class="en">Internship</span><span class="zh">实习经历</span></h2>
+  <div>
+   <div class="entry">
+    <div class="row"><h3><span class="en">Wuxi Venture Capital Group</span><span class="zh">无锡市创新投资集团</span></h3><span class="date"><span class="en">Jul – Aug 2026</span><span class="zh">2026.07 – 2026.08</span></span></div>
+    <div class="meta"><span class="en">Intern, M&amp;A and Capital Markets Department</span><span class="zh">并购与资本市场部实习生</span></div>
+   </div>
+  </div>
+ </div>
+ <div class="block">
+  <h2><span class="en">Projects</span><span class="zh">项目经历</span></h2>
+  <div>
+   <div class="entry">
+    <div class="row"><h3><a href="https://www.gsm.pku.edu.cn/thought_leadership/kt/ktqs.htm" target="_blank" rel="noopener"><span class="en">“Guanghua Thinking” Think-Tank Project</span><span class="zh">“光华思想力”智库项目</span></a></h3><span class="date"><span class="en">Mar 2025 – present</span><span class="zh">2025.03 至今</span></span></div>
+    <div class="meta"><span class="en">Research Assistant, Development and Management Models of Private Enterprises</span><span class="zh">民营企业发展与管理模式课题研究助理</span></div>
+   </div>
+   <div class="entry">
+    <div class="row"><h3><span class="en">2nd National University Digital Finance Case Competition</span><span class="zh">第二届全国高校数字金融案例大赛</span></h3><span class="date"><span class="en">Jul – Oct 2025</span><span class="zh">2025.07 – 2025.10</span></span></div>
+    <p class="work"><span class="tag"><span class="en">Case study</span><span class="zh">作品</span></span><a href="works/dfcc-case.html"><span class="en">Floating Prosperity: A Case Study of Data Asset Recognition at SCI99</span><span class="zh">《浮动的繁荣：基于卓创资讯数据资产入表实践的案例分析》</span></a></p>
+   </div>
+   <div class="entry">
+    <div class="row"><h3><span class="en">34th Peking University Challenge Cup</span><span class="zh">北京大学第三十四届“挑战杯”</span></h3><span class="date"><span class="en">Nov 2025 – Mar 2026</span><span class="zh">2025.11 – 2026.03</span></span></div>
+    <div class="meta"><span class="en">First author</span><span class="zh">第一作者</span></div>
+    <p class="work"><span class="tag"><span class="en">Paper</span><span class="zh">作品</span></span><a href="works/homework-free-day.html"><span class="en">Time Constraints, Family Characteristics and the Burden Reduction Effect of Homework-Free Days</span><span class="zh">《时间约束、家庭特征与无作业日减负效果》</span></a><span class="en"> (abstract)</span><span class="zh">（摘要）</span></p>
+   </div>
+  </div>
+ </div>
+ <div class="block">
+  <h2><span class="en">Campus</span><span class="zh">校园经历</span></h2>
+  <div>
+   <div class="entry">
+    <div class="row"><h3><span class="en">Assistant to the Secretary, Youth League Committee of Guanghua School of Management, Peking University</span><span class="zh">北京大学光华管理学院团委书记助理</span></h3><span class="date"><span class="en">Sep 2026 – present</span><span class="zh">2026.09 至今</span></span></div>
+    <p class="detail"><span class="en">Previously Head of the Wotu Program Committee of the Youth League Committee and Leader of the Shandong Rizhao Field Practice Team. Led the work of the Wotu Program Committee, organizing flagship events such as the 2026 Wotu Forum and the 2025 Wotu Program Review and Showcase, and coordinating over 20 field-practice bases nationwide, 100+ person-times of government and business contacts at the bases, nearly 30 Guanghua professors and 200+ person-times of enrolled students. The Wotu Program, a civic-practice project, has repeatedly been selected as an outstanding university-level practice project and widely covered by mainstream media including <i>People’s Daily</i>; posts I wrote or reviewed have passed 10,000 views, and several pieces in the practice-report collection I helped compile were highly praised by local governments.</span><span class="zh">历任光华管理学院团委沃土计划委员会部长、山东日照实践团领队，统筹沃土计划委员会工作，牵头筹办2026沃土论坛、2025沃土计划总结展示会等大型品牌活动，累计协调全国实践基地超20家、基地政企对接同志超100人次、学院教授近30位、选课学生200余人次。“沃土计划”思政实践项目多次入选校级优秀实践项目，多次获《人民日报》等各级主流媒体广泛报道，主笔或审核的相关推送浏览量破万次，参与编写的实践报告成果集中多篇内容获地方政府高度评价。</span></p>
+   </div>
+  </div>
+ </div>
+ <div class="block">
+  <h2><span class="en">Skills</span><span class="zh">专业技能</span></h2>
+  <ul class="skills">
+   <li><b><span class="en">Tools</span><span class="zh">工具使用</span></b><span class="en">Proficient in Wind and iFinD for market, financial-statement and industry data; Python for data cleaning, statistical analysis and visualization; Microsoft Office; skilled at building automated, AI-assisted research workflows</span><span class="zh">熟练使用 Wind、iFinD 金融终端提取行情、财务与行业数据；运用 Python 进行数据清洗、统计分析与可视化；熟练使用 Microsoft Office；善用 AI 工具搭建自动化辅助研究工作流</span></li>
+   <li><b><span class="en">Languages</span><span class="zh">语言能力</span></b><span class="en">English (TOEFL 111, Speaking 28); Mandarin (native)</span><span class="zh">英语（TOEFL 111 分，其中口语 28 分）；普通话（母语）</span></li>
+  </ul>
+ </div>
+</section>
+
+<style>
+.awards{list-style:none;margin:0;padding:0}
+.awards li{display:grid;grid-template-columns:4em minmax(0,1fr);gap:14px;padding:0 0 18px}
+.awards.plain li{padding-bottom:14px}
+.awards.plain li:last-child{padding:0}
+h3 a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:1.5px}
+.awards li:last-child{padding:0}
+.awards .yr{color:var(--red);font-weight:600}
+
+.awards small{display:block;color:var(--mute);font-size:16px}
+</style>
+<section class="view" id="v-awards" hidden>
+ <div class="block">
+  <h2><span class="en">Awards</span><span class="zh">专业奖项</span></h2>
+  <ul class="awards">
+   <li><span class="yr">2025</span><div><a href="works/model-apec.html"><span class="en">16th MODEL APEC Conference</span><span class="zh">第十六届 MODEL APEC 大会</span></a> <span class="en">— Annual Champion</span><span class="zh">总冠军</span><small><span class="en">Selected through campus, regional and national rounds that draw over ten thousand students from more than a hundred universities each year; only one Annual Champion is named</span><span class="zh">历经校园选拔赛、地区赛、全国总决赛层层选拔，每年百余所高校、上万名学生参与，年度总冠军仅一人</span></small></div></li>
+   <li><span class="yr">2025</span><div><a href="https://cn.chinadaily.com.cn/a/202510/20/WS68f5eccba310c4deea5ed3d3.html" target="_blank" rel="noopener"><span class="en">2nd National University Digital Finance Case Competition</span><span class="zh">第二届全国高校数字金融案例大赛</span></a> <span class="en">— Third Prize (6th nationwide)</span><span class="zh">三等奖（全国第六名）</span><small><span class="en">445 teams from 173 universities entered; ranked 6th, in the top 1.4%</span><span class="zh">全国 173 所高校 445 支团队参赛，位列全国第六（前 1.4%）</span></small></div></li>
+   <li><span class="yr">2026</span><div><span class="en">34th Peking University Challenge Cup — May Fourth Youth Science Award Competition</span><span class="zh">北京大学第三十四届“挑战杯”——五四青年科学奖竞赛</span> <span class="en">— Third Prize</span><span class="zh">三等奖</span></div></li>
+  </ul>
+ </div>
+ <div class="block">
+  <h2><span class="en">Honors</span><span class="zh">综合荣誉与奖学金</span></h2>
+  <ul class="awards plain">
+   <li><span class="yr"></span><div><span class="en">Merit Student Pacesetter, Peking University (twice)</span><span class="zh">北京大学三好学生标兵（两次）</span><small><span class="en">Selected from Merit Students; capped at 2% of eligible students each year</span><span class="zh">从当年“三好学生”中择优评选，评选比例不超过参评学生人数的 2%</span></small></div></li>
+   <li><span class="yr"></span><div><span class="en">May Fourth Scholarship, Peking University</span><span class="zh">北京大学五四奖学金</span><small><span class="en">The university’s highest annual scholarship</span><span class="zh">校设年度最高荣誉奖学金</span></small></div></li>
+   <li><span class="yr"></span><div><span class="en">“Global Shaping Power” Scholarship, Peking University</span><span class="zh">北京大学“全球塑造力”奖学金</span></div></li>
+   <li><span class="yr"></span><div><span class="en">Huatai Securities Science and Technology Scholarship, Peking University</span><span class="zh">北京大学华泰证券科技奖学金</span></div></li>
+   <li><span class="yr"></span><div><span class="en">Lingrui Scholarship, Guanghua School of Management</span><span class="zh">光华管理学院羚锐奖学金</span></div></li>
+   <li><span class="yr"></span><div><span class="en">Cross-Strait Elite Exchange Camp Scholarship</span><span class="zh">两岸菁英交流营奖学金</span></div></li>
+  </ul>
+ </div>
+</section>
+
+<style>
+.wx{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:40px;align-items:start}
+.wx h3{font-size:26px}
+.hob{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.arts{list-style:none;margin:0;padding:0}
+.arts li{margin:0 0 18px}
+.arts .tag{display:block;margin:0 0 2px}
+.arts a{font:600 21px/1.4 "Noto Serif SC","Crimson Pro",serif}
+.qr{margin:0;background:#fff;padding:10px;border:1px solid var(--line);text-align:center}
+.qr img{width:100%;height:auto;display:block}
+.qr figcaption{font-size:14px;color:#596370;margin-top:4px}
+@media(max-width:760px){.wx{grid-template-columns:minmax(0,1fr)}.qr{max-width:200px}}
+</style>
+<section class="view" id="v-personal" hidden>
+ <div class="block">
+  <h2><span class="en">WeChat Account</span><span class="zh">个人公众号</span></h2>
+  <div class="wx">
+   <div>
+    <h3>熊猫二胖</h3>
+    <p class="en">My personal WeChat account, where I share business knowledge, analyze current events and explain the basic concepts of economics and finance.</p>
+    <p class="zh">我的个人公众号，分享商业知识，分析热点事件，科普经济金融基础概念。</p>
+   </div>
+   <figure class="qr"><img src="qr.jpg" alt="QR code for the WeChat official account 熊猫二胖" width="430" height="430"><figcaption><span class="en">Scan in WeChat to follow</span><span class="zh">微信扫码关注</span></figcaption></figure>
+  </div>
+ </div>
+ <div class="block">
+  <h2><span class="en">Selected Articles</span><span class="zh">代表文章</span></h2>
+  <ul class="arts">
+   <li><span class="tag"><span class="en">Learn a Little Economics · No. 07</span><span class="zh">学一点经济学 · 第 07 期</span></span><a href="articles/econ-07.html">信息不对称、道德风险与激励相容</a></li>
+   <li><span class="tag"><span class="en">Erpang on Business</span><span class="zh">二胖说商业</span></span><a href="articles/ai-hiring.html">企业智能化转型与用工情况的小观察</a></li>
+  </ul>
+ </div>
+ <div class="block">
+  <h2><span class="en">Beyond Work</span><span class="zh">兴趣爱好</span></h2>
+  <ul class="hob">
+   <li><span class="en">Basketball: Guanghua School of Management team; lead organizer of the “Guanghua Cup” basketball tournament</span><span class="zh">篮球：光华管理学院院队、“光华杯”篮球赛主要负责人</span></li>
+   <li><span class="en">Table tennis: Guanghua School of Management team</span><span class="zh">乒乓球：光华管理学院院队</span></li>
+   <li><span class="en">Hosting: Peking University Youth League Committee Performing Arts Talent Pool</span><span class="zh">主持：北京大学校团委文艺人才库</span></li>
+  </ul>
+ </div>
+</section>
+
+</main>
+
+<style>
+footer{border-top:2px solid var(--line);text-align:center;padding:28px 0 40px;color:var(--mute);font-size:16px}
+</style>
+<footer><div class="wrap">© 2026 Yue Ying (Zelf)</div></footer>
+
+<script>
+{
+ const b=document.body,btn=document.getElementById('lang');
+ const setLang=z=>{b.classList.toggle('zh',z);document.documentElement.lang=z?'zh-CN':'en';btn.textContent=z?'English':'中文';try{localStorage.setItem('lang',z?'zh':'en')}catch(e){}};
+ let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+ setLang(saved==='zh');
+ btn.addEventListener('click',()=>setLang(!b.classList.contains('zh')));
+
+ const views=['about','experience','awards','personal'];
+ const show=()=>{
+  const h=location.hash.slice(1),v=views.includes(h)?h:(h==='contact'?'about':'about');
+  views.forEach(n=>{document.getElementById('v-'+n).hidden=n!==v});
+  document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(h==='contact')document.getElementById('contact').scrollIntoView();else window.scrollTo(0,0);
+ };
+ addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>

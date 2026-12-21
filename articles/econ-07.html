@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>信息不对称、道德风险与激励相容 · Yue Ying</title>
+<meta name="claude:search" content="A long-form Chinese article page on a personal homepage, set in a calm serif reading column with a series label, title and a link back to the homepage. Also known as a blog post or essay page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Crimson+Pro:wght@400;600&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0b131c);--ink:light-dark(#121a24,#e9eaea);--mute:light-dark(#596370,#9fabb7);--link:light-dark(#1d5a6b,#7fc4d2);--line:light-dark(#e4e2dc,#1f2c3a);--gold:#c9952f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17.5px/1.95 "Noto Serif SC","Crimson Pro",serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+header{border-top:5px solid var(--gold);border-bottom:1px solid var(--line)}
+header div{max-width:760px;margin:0 auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.home{font:600 24px "Cormorant Garamond","Noto Serif SC",serif;text-decoration:none;color:var(--ink)}
+.back{font-size:15px;text-decoration:none}
+article{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+.series{color:var(--gold);font-weight:600;font-size:15px;letter-spacing:.06em;margin:0}
+h1{font-size:clamp(28px,4.6vw,38px);line-height:1.3;margin:10px 0 36px;font-weight:700}
+h2{font-size:21px;line-height:1.45;margin:2.2em 0 .6em;font-weight:700}
+p{margin:0 0 1.05em}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;margin:1.4em 0}
+td,th{border-top:1px solid var(--line);padding:10px 8px;vertical-align:top;text-align:start}
+tr:first-child td{font-weight:700;border-top:2px solid var(--ink)}
+.scroll{overflow-x:auto}
+footer{max-width:760px;margin:0 auto;padding:24px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div><a class="home" href="../index.html">Yue Ying</a><a class="back" href="../index.html#personal">← 返回主页</a></div></header>
+<article>
+<p class="series">学一点经济学 · 第 07 期｜微观经济学</p>
+<h1>信息不对称、道德风险与激励相容</h1>
+<h2>阅读提示</h2>
+<p>全文约2300字。如果时间不多，可以直接翻到文末的「30秒回顾」。</p>
+<p>文中部分案例与情境参考经典经济学教材、课程讲义及公开研究，部分材料可能难以准确追溯最初出处。如涉及版权问题，请联系作者，核实后将立即删除相关内容。</p>
+<p>感谢所有热爱经济学的人们。</p>
+<h2>情境</h2>
+<p>大学常要求学生独立完成课程论文，一般不允许使用AI代写。</p>
+<p>为了设计合适的考核机制，老师选取了两篇论文进行试评阅。一篇是学生花费数周时间阅读文献、思考和修改后完成的，另一篇则主要由AI生成。</p>
+<p>遗憾的是，仅凭最终提交的论文内容，老师发现很难区分二者。</p>
+<p>于是，老师决定引入文章AI率检测，要求学生提交的论文AI率必须低于一个规定的值，否则需要重新修改。这样的评价方式引起了不小的争议。</p>
+<h2>老师为什么要这么做？有没有更好的评价方式？</h2>
+<p>我们先就事论事地分析一下，争议发生的原因往往是大家的视角、立场和信息不同。</p>
+<p>在实际工作中，我们往往更加关注最终交付成果的质量。如果借助AI能够在保证质量的同时提高工作效率，那么使用AI是一件值得鼓励的事情。</p>
+<p>但是，在大学教育中，完成一篇论文的过程本身就是老师布置这项作业的重要目的。</p>
+<h2>从老师的角度出发，老师既希望通过论文了解学生对所学知识的真实掌握情况，也希望学生通过阅读文献、提出问题和论证观点，培养独立开展研究的能力。</h2>
+<p>AI的出现使论文质量与学生的实际能力之间的关系变得复杂。当老师无法通过最终提交的论文判断学生在多大程度上独立完成了研究时，便希望借助AI率检测获取更多信息，以保证考核结果能够真实反映学生的能力。</p>
+<p>从学生的角度来看呢？</p>
+<p>正如我们在第五期介绍的<strong>古德哈特定律</strong>，当AI率成为一项硬性考核指标，学生便有动机研究什么样的文字容易通过检测。本就想走捷径的学生最终熟练掌握的或许是逃避AI检测的种种手段，而对于独立完成论文的学生而言，原本只需要对文章的内容和质量负责，现在却也需要额外证明文章是自己写的。</p>
+<p>如果检测结果超过了规定的阈值，即使文章不存在任何内容上的问题，学生也不得不进行修改，甚至通过刻意制造病句、降低质量来降低AI率，如同进行“证明你妈是你妈”的荒唐游戏。真正值得花费时间反复推敲的研究方法、论证过程和文章观点，反而可能得不到足够的重视。</p>
+<p>社会大众也可能会有不同的视角。由于他们无从判断学校与老师的真实动机，他们可能质疑：这种要求背后是不是一门生意。</p>
+<p>不少专业的AI检测系统提供付费检测服务（AI降重也可能需要付费）。如果学校要求学生自行付费检测，学生为了达到规定的AI率而反复购买检测服务，那么这部分新增支出究竟为教育创造了什么价值？最终这笔钱除了进入检测机构的腰包，还有什么意义？</p>
+<p>老师有监督的理由，学生和社会大众也有质疑这种监督方式的理由。</p>
+<p>大家或许发现了，造成矛盾的一个重要原因在于：学生清楚自己是如何完成论文的，老师却很难获得这些信息；老师清楚自己设置考核方式的动机，社会大众却很难了解。</p>
+<p>经济学将参与各方掌握的相关信息存在差异的情况称为<strong>信息不对称（Asymmetric
+Information）</strong>。</p>
+<p>在信息不对称的情况下，人们可能利用自己的信息优势，作出对自己更加有利的选择。</p>
+<p>假设独立完成一篇论文需要20个小时，而使用AI代写只需要1个小时。如果老师能够准确识别这两种行为，就可以通过考核规则使违规者承担相应的代价。</p>
+<p>但如果老师无法区分二者，两种方式又能获得相同的成绩，那么对于更加看重成绩而非这项作业所带来的能力提升的学生而言，使用AI代写就可能成为更有吸引力的选择。<strong>老师原本希望通过成绩激励学生投入学习，但学生实际上可以在不付出相应学习成本的情况下获得同样的回报。</strong></p>
+<p>经济学将这种由于一方难以观察另一方的行为，而另一方有动力采取有利于自身却损害对方利益的行动的激励问题称为<strong>道德风险（Moral
+Hazard）</strong>。</p>
+<p>道德风险最经典的应用之一是保险市场。</p>
+<p>假设一份汽车保险能够赔付交通事故造成的全部车辆维修费用。在没有购买保险时，驾驶者需要自行承担维修费用，因此有动力投入时间和精力防范事故。购买保险后，由于部分事故损失转移给了保险公司，驾驶者可能更容易危险驾驶（TA知道反正车损会由保险公司赔付）。如果保险公司不能充分观察驾驶者投保后的行为，就难以根据这些行为调整保费。</p>
+<p>类似地，保险市场还存在另一种由信息不对称引发的问题。</p>
+<p>假设市场上有两类驾驶者，人数相等。低风险驾驶者每年发生事故的概率为1%，高风险驾驶者则为10%。假设每人每年最多发生一次事故，每次事故造成的车辆损失均为10000元。</p>
+<p>对于保险公司而言，为两类驾驶者提供全额车辆损失保险的年度预期赔付成本分别为100元和1000元。如果保险公司无法准确区分两类驾驶者，在不考虑其他经营成本的情况下，可以按照平均风险将保费统一定为550元。</p>
+<p>对于高风险驾驶者而言，支付550元就能避免预期为1000元的损失，这份保险相当有吸引力。而对于低风险驾驶者而言，如果他们认为规避风险所带来的好处不足以弥补550元的保费，就可能放弃投保。</p>
+<p>假如一部分低风险驾驶者退出，高风险驾驶者在投保人中的比例就会提高，保险公司的平均预期赔付成本也将超过原先计算的550元。<strong>保险公司为了避免亏损而提高保费，又可能导致更多低风险驾驶者退出，形成恶性循环。</strong></p>
+<p>值得注意的是，整个过程中，每位驾驶者原有的事故发生概率并没有发生变化，发生变化的是保险公司客户的构成。</p>
+<p>这一现象被称为<strong>逆向选择（Adverse
+Selection）</strong>，即由于交易对象的某些特征难以被观察，同样的交易条件对不同类型的交易对象具有不同的吸引力，使得信息劣势方更容易与对自己不利的交易对象达成交易。</p>
+<p>逆向选择和道德风险的主要区别在于，逆向选择中，你不了解交易对象原本具有怎样的特征；道德风险中，你难以观察对方在达成约定后采取了怎样的行动。</p>
+<p>为了缓解逆向选择，保险公司可以参考驾驶者过去的事故记录，对不同风险水平的人制定不同的保费。经济学将信息劣势方主动获取信息、识别不同类型交易对象的行为称为<strong>筛选（Screening）</strong>。</p>
+<p>为了缓解道德风险，保险公司则可以设置免赔额。例如，发生事故后，驾驶者需要自行承担前1000元的维修费用。这样，即使保险公司无法时刻监督驾驶者，驾驶者依然有经济上的理由去避免事故。</p>
+<p>这两种方法体现了处理信息不对称问题的两种思路：</p>
+<p>一是尝试获取更多信息；</p>
+<p>二是在无法充分获取信息的情况下，通过改变参与者面对的激励来解决问题。</p>
+<p>后者涉及机制设计中的一个重要概念，<strong>激励相容（Incentive
+Compatibility）</strong>。一项机制如果能够使参与者按照设计者所期望的方式行动，同时又符合参与者自身利益最大化的要求，我们就称其满足激励相容条件。</p>
+<p>回到文章开头的情境。</p>
+<p>老师希望学生掌握独立开展研究的能力，学生希望取得理想的成绩。存不存在一种考核机制，让学生为了获得高分，就有动力真正掌握相应的能力？</p>
+<p>有一些尝试。比如，在伯克利，有些教授会将课程论文的成绩分为论文质量和个人口头答辩两部分，并赋予答辩足够的权重。在答辩过程中，老师可以要求学生解释为什么选择这个研究问题，为什么采用这种研究方法，关键结论是如何得出的，以及当某个假设条件发生改变时，原有的结论是否依然成立。</p>
+<p>在这样的考核机制下，仅仅提交一篇优秀的论文还不足以获得高分。无论学生是否借助AI完成了部分工作，为了取得理想的成绩，他都需要投入时间理解研究问题、检验论证过程，并对自己的研究结论作出判断。</p>
+<p>老师不必准确掌握学生完成论文过程中的每一个细节，也能够对学生的研究能力作出更加直接的评价。</p>
+<h2>如果学生为了提高自己的成绩而付出的努力，恰好也是老师希望学生为提升自身能力而付出的努力，那么这项考核机制就体现了激励相容的思想。</h2>
+<h2>30秒回顾</h2>
+<h2>信息不对称（Asymmetric Information）</h2>
+<p>经济活动的参与各方掌握的相关信息存在差异。</p>
+<h2>道德风险（Moral Hazard）</h2>
+<p>由于个人行为难以被观察，个人有动力采取有利于自身却损害交易对方利益的行动，由此产生激励问题。</p>
+<h2>逆向选择（Adverse Selection）</h2>
+<p>交易对象的某些特征难以被观察，信息不对称导致交易对象的构成朝着对信息劣势方不利的方向变化。</p>
+<h2>激励相容（Incentive Compatibility）</h2>
+<p>机制的设计使参与者按照预期方式行动，符合其自身利益最大化的要求。</p>
+<h2>进一步了解？</h2>
+<p>感兴趣的朋友可以进一步搜索以下经济学概念。</p>
+<p>柠檬市场（Lemons
+Market）、筛选（Screening）、信号传递（Signaling）、委托—代理问题（Principal-Agent
+Problem）、机制设计（Mechanism Design）。</p>
+<h2>延伸阅读</h2>
+<p>曼昆（N. Gregory
+Mankiw）《经济学原理（微观经济学分册）》，“微观经济学前沿”一章中有关信息不对称的内容。</p>
+
+</article>
+<footer>© 2026 Yue Ying (Zelf) · 首发于公众号「熊猫二胖」</footer>
+</body>
+</html>
