@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yue Ying (Zelf)</title>
-<meta name="claude:search" content="A bilingual personal homepage for a finance undergraduate in a classic academic style: serif name with navigation on one ruled header line, a warm gold accent, and a portrait beside a pale blue-grey text panel, with education and contact rows below. Four tabs cover about me, experience and expertise, awards with event photos, and a personal tab with a WeChat official account and interests. Also known as an academic homepage or personal website.">
+<meta name="claude:search" content="A bilingual personal homepage for a finance undergraduate in a classic academic style: serif name with navigation on one ruled header line, a warm gold accent, and a sunlit campus portrait beside a pale sky-blue text panel, with education and contact rows below. Four tabs cover about me, experience and expertise, awards with event photos, and a personal tab with a WeChat official account and interests. Also known as an academic homepage or personal website.">
 <meta name="description" content="Yue Ying (Zelf) — Finance undergraduate, Guanghua School of Management, Peking University.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0b131c);--ink:light-dark(#121a24,#e9eaea);--mute:light-dark(#596370,#9fabb7);--link:light-dark(#1d5a6b,#7fc4d2);--line:light-dark(#e4e2dc,#1f2c3a);--panel:light-dark(#eef2f6,#132232);--panelink:light-dark(#121a24,#eef2f5);--red:#c9952f;--ph:light-dark(#eef0f2,#1c1f23)}
+:root{color-scheme:light dark;--bg:light-dark(#fcfbf8,#0d1520);--ink:light-dark(#14213a,#e9edf2);--mute:light-dark(#5a6678,#a2afbf);--link:light-dark(#1d4f8c,#8fb8e8);--line:light-dark(#e6e4dd,#213047);--panel:light-dark(#eaf2fa,#14253b);--panelink:light-dark(#14213a,#eef2f5);--red:#d39d2a;--ph:light-dark(#eef0f2,#1c1f23)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.65 "Crimson Pro","Noto Serif SC",Georgia,serif;overflow-x:clip}
@@ -24,9 +24,13 @@ body.zh{font-size:17px}
 <body>
 
 <style>
-header{border-top:5px solid var(--red);padding:40px 0 0}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-top:5px solid var(--red);padding:32px 0 0;transition:padding .2s}
+header.compact{padding-top:10px;box-shadow:0 6px 18px rgba(20,33,58,.08)}
+header.compact .wrap{padding-bottom:8px}
+header.compact .name{font-size:26px}
+header.compact .sub{display:none}
 header .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 40px;border-bottom:1px solid var(--line);padding-bottom:18px}
-.name{font:600 clamp(34px,5vw,46px)/1.05 "Cormorant Garamond","Noto Serif SC",serif;letter-spacing:.02em;margin:0}
+.name{font:600 clamp(34px,5vw,46px)/1.05 "Cormorant Garamond","Noto Serif SC",serif;letter-spacing:.02em;margin:0;transition:font-size .2s}
 .sub{color:var(--mute);margin:6px 0 0;font-size:17px;font-style:italic}
 .navrow{display:flex;align-items:center;gap:22px}
 nav{display:flex;flex-wrap:wrap;gap:4px 28px}
@@ -34,7 +38,7 @@ nav a{font:500 18px "Crimson Pro","Noto Serif SC",serif;text-decoration:none;col
 nav a:hover{color:var(--ink)}
 nav a[aria-current=page]{color:var(--ink);border-color:var(--red)}
 #lang{white-space:nowrap;flex:none;font:500 15px "Crimson Pro","Noto Serif SC",serif;color:var(--mute);background:none;border:1px solid var(--line);border-radius:3px;min-height:36px;padding:0 12px;cursor:pointer}
-@media(max-width:700px){header{padding-top:28px}nav{gap:2px 20px}nav a{font-size:17px}}
+@media(max-width:700px){header{padding-top:20px}header .wrap{gap:10px;position:relative}#lang{position:absolute;top:0;right:24px;min-height:34px}header.compact #lang{top:-4px}.navrow{width:100%;gap:12px}nav{width:100%;flex-wrap:nowrap;overflow-x:auto;justify-content:space-between;gap:14px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{font-size:16.5px;white-space:nowrap}header.compact .name{font-size:22px}}
 </style>
 <header>
  <div class="wrap">
@@ -56,10 +60,11 @@ nav a[aria-current=page]{color:var(--ink);border-color:var(--red)}
 
 <style>
 main.wrap{padding-top:44px;padding-bottom:72px}
+html{scroll-padding-top:120px}
 .view[hidden]{display:none}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch}
-.photo{display:block;width:100%;height:100%;min-height:560px;object-fit:cover;object-position:50% 25%;background:var(--ph)}
-.panel{background:var(--panel);color:var(--panelink);padding:clamp(28px,4.5vw,56px);font-size:18px;line-height:1.7;display:flex;flex-direction:column;justify-content:center;border-left:5px solid var(--red)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;padding:8px 0 16px}
+.photo{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;background:var(--ph);box-shadow:0 20px 44px rgba(20,33,58,.20)}
+.panel{position:relative;z-index:1;margin-left:-56px;background:var(--panel);color:var(--panelink);padding:clamp(28px,4vw,52px);font-size:18px;line-height:1.7;border-left:5px solid var(--red);box-shadow:0 14px 36px rgba(20,33,58,.12)}
 .panel p{margin:0 0 18px}.panel p:last-child{margin:0}
 .panel a{color:var(--link)}
 .contact{margin-top:44px;display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:20px;border-top:2px solid var(--line);padding-top:36px}
@@ -67,7 +72,7 @@ h2{font:600 26px/1.2 "Cormorant Garamond","Noto Serif SC",serif;letter-spacing:.
 .contact ul{list-style:none;margin:0;padding:0}
 .contact li{margin:0 0 12px;overflow-wrap:anywhere}
 .contact small{display:block;color:var(--mute);font-size:15px}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.photo{aspect-ratio:4/3;height:auto;min-height:0}.panel{font-size:18px;border-left:0;border-top:5px solid var(--red)}.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding-top:0}.photo{aspect-ratio:4/5;object-position:50% 12%}.panel{margin:-72px 14px 0;font-size:17px;border-left:0;border-top:5px solid var(--red);padding:26px 22px}.contact{grid-template-columns:minmax(0,1fr)}}
 </style>
 <main class="wrap">
 
@@ -264,6 +269,9 @@ footer{border-top:2px solid var(--line);text-align:center;padding:28px 0 40px;co
   if(h==='contact')document.getElementById('contact').scrollIntoView();else window.scrollTo(0,0);
  };
  addEventListener('hashchange',show);show();
+ const hd=document.querySelector('header');let c=false;
+ const onS=()=>{const y=scrollY;if(!c&&y>90){c=true;hd.classList.add('compact')}else if(c&&y<10){c=false;hd.classList.remove('compact')}};
+ addEventListener('scroll',onS,{passive:true});onS();
 }
 </script>
 </body>
